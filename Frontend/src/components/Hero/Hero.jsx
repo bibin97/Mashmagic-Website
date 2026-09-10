@@ -87,10 +87,10 @@ const Hero = () => {
               <div className="text-center flex flex-col items-center w-[120px] sm:w-[110px]">
                 <div className="flex -space-x-3 mb-2">
                    {[
-                     "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=100&h=100",
-                     "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=100&h=100",
-                     "https://images.unsplash.com/photo-1571513722275-4b41940f54b8?auto=format&fit=crop&q=80&w=100&h=100",
-                     "https://images.unsplash.com/photo-1601288496920-b6154fe3626a?auto=format&fit=crop&q=80&w=100&h=100"
+                     "/images/alphin_shibu.jpg",
+                     "/images/bezal_sanoj.jpg",
+                     "/images/student 1.png",
+                     "/images/student 2.png"
                    ].map((src, i) => (
                      <div key={i} className="w-10 h-10 sm:w-12 sm:h-12 rounded-full border-2 border-white bg-gray-200 overflow-hidden shadow-sm">
                         <img src={src} alt="Parent" className="w-full h-full object-cover" />
