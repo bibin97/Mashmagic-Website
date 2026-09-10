@@ -210,9 +210,14 @@ export default function TestimonialCard({ showVideos = false }) {
               <span className="absolute inset-0 w-full h-full bg-white/20 transform -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out pointer-events-none" />
               BOOK A FREE DEMO 🚀
             </button>
-            <button className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/40 hover:border-white text-white font-bold text-xs md:text-sm uppercase tracking-wider shadow-md hover:scale-105 transition-all duration-300 cursor-pointer">
+            <a 
+              href="https://wa.me/917012128756"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center justify-center px-6 py-3 rounded-full bg-white/20 hover:bg-white/30 backdrop-blur-md border border-white/40 hover:border-white text-white font-bold text-xs md:text-sm uppercase tracking-wider shadow-md hover:scale-105 transition-all duration-300 cursor-pointer"
+            >
               CONTACT ADMISSIONS 📞
-            </button>
+            </a>
           </div>
         </motion.div>
       </div>
