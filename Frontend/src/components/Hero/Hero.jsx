@@ -43,6 +43,15 @@ const Hero = () => {
           tl.to({}, { duration: 0.3 });
         });
       }
+
+      // Number Counter Animation
+      gsap.from(".count", {
+        textContent: 0,
+        duration: 2.5,
+        ease: "power2.out",
+        snap: { textContent: 1 },
+        stagger: 0.2,
+      });
     });
 
     return () => ctx.revert();
