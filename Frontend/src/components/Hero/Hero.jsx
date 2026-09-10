@@ -45,12 +45,19 @@ const Hero = () => {
       }
 
       // Number Counter Animation
-      gsap.from(".count", {
-        textContent: 0,
-        duration: 2.5,
-        ease: "power2.out",
-        snap: { textContent: 1 },
-        stagger: 0.2,
+      const counts = gsap.utils.toArray(".count");
+      counts.forEach((el, index) => {
+        const target = parseInt(el.textContent, 10) || 0;
+        const obj = { val: 0 };
+        gsap.to(obj, {
+          val: target,
+          duration: 2.5,
+          ease: "power2.out",
+          delay: index * 0.2, // Stagger effect
+          onUpdate: () => {
+            el.textContent = Math.floor(obj.val);
+          }
+        });
       });
     });
 
