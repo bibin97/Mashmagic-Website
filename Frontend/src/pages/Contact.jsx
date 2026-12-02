@@ -59,6 +59,16 @@ export default function Contact() {
                 </div>
               </a>
 
+              <a href="tel:+918301000158" className="flex items-center gap-5 p-4 rounded-2xl bg-white/5 hover:bg-white/10 transition-all border border-white/10 group/link">
+                <div className="w-12 h-12 rounded-xl bg-[#008080]/20 flex items-center justify-center text-[#008080] group-hover/link:bg-[#008080] group-hover/link:text-white transition-colors">
+                  <Phone className="w-6 h-6" />
+                </div>
+                <div>
+                  <div className="text-xs text-slate-400 uppercase tracking-wider">Call Us</div>
+                  <div className="text-lg font-bold text-white">+91 830100 0158</div>
+                </div>
+              </a>
+
               <a href="https://wa.me/917012128756" target="_blank" rel="noopener noreferrer" className="flex items-center gap-5 p-4 rounded-2xl bg-white/5 hover:bg-white/10 transition-all border border-white/10 group/link">
                 <div className="w-12 h-12 rounded-xl bg-[#25D366]/20 flex items-center justify-center text-[#25D366] group-hover/link:bg-[#25D366] group-hover/link:text-white transition-colors">
                   <MessageCircle className="w-6 h-6" />

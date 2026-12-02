@@ -53,6 +53,10 @@ export default function Footer() {
                 <span>+91 701212 8756</span>
               </li>
               <li className="flex items-start gap-2.5">
+                <span className="text-[#f8ba2b] mt-0.5 font-bold">📞</span>
+                <span>+91 830100 0158</span>
+              </li>
+              <li className="flex items-start gap-2.5">
                 <span className="text-[#f8ba2b] mt-0.5 font-bold">✉️</span>
                 <span className="break-all">hellomashmagic@gmail.com</span>
               </li>
